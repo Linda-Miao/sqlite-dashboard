@@ -255,10 +255,16 @@ departments (id, name, budget)
 
 The user wants: {user_question}
 
+Rules for SQL query:
+- ALWAYS start with SELECT
+- ALWAYS include the full query
+- NEVER return partial queries like 'WHERE ...' alone
+- ALWAYS use complete syntax: SELECT ... FROM ... WHERE ...
+
 Reply in this exact format:
 1. One sentence explaining what you understood
-2. The SQL query they need
-3. One sentence telling them to copy the query into the query box below
+2. The complete SQL query (inside a code block)
+3. One sentence telling them to copy the query into the Advanced query box below
 
 Keep it very simple — the user may not know SQL."""
                         }]
